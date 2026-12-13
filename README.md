@@ -1,4 +1,4 @@
-# District-Level Tobacco Production in Bangladesh, 2015–16 to 2024–25
+# District-Level Trends in Tobacco Cultivation, Production, and Yield in Bangladesh (2015–16 to 2024–25)
 
 This project describes where tobacco was cultivated in Bangladesh and how recorded cultivated area, production and yield changed over ten agricultural years. The processed dataset covers **all 64 districts**, with **640 district-year records** compiled from Bangladesh Bureau of Statistics (BBS) agricultural publications.
 
@@ -95,16 +95,14 @@ The workbook uses a provisional reconciliation for Kushtia in 2018–19 and incl
 
 *Figure 9. Ten-year cultivated area totals for all 64 districts.*
 
-![Area-weighted yield across districts](figures/District-wise%20Area-Weighted%20Tobacco%20Yield%20%282015%E2%80%9316%20to%202024%E2%80%9325%29.png)
+![Area-weighted yield across districts](figures/District-wise%20Area-Weighted%20Tobacco%20Yield%20%282015%E2%80%9316%20to%202024%E2%80%9325%29%20%282015%E2%80%9316%20to%202024%E2%80%9325%29.png)
 
 *Figure 10. Ten-year area-weighted yield for the 27 districts with recorded cultivated area.*
 
 ## Source and citation
 
-The **Bangladesh Bureau of Statistics (BBS)** is the source of the agricultural estimates. This project workbook is a processed compilation. Original BBS PDFs are linked through their publication sources.
+The **Bangladesh Bureau of Statistics (BBS)** is the source of the agricultural estimates. This workbook is a processed compilation.
 
-- [BBS agricultural yearbook index](https://bbs.portal.gov.bd/site/page/3e838eb6-30a2-4709-be85-40484b0c16c6)
-- [BBS Statistical Yearbook of Bangladesh 2019, Table 4.30](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/dc55b7055a2744c2b1bbb4b869de8b87.pdf#page=167)
-- [BBS Quarterly Report on Crop Statistics and Agricultural Labour Wage, April to June 2024](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/bb15c797e89d4955ba8f973d3f904daf.pdf#page=5)
+- [Bangladesh Bureau of Statistics (BBS) — Yearbook of Agricultural Statistics](https://bbs.gov.bd/pages/static-pages/6922e0d6933eb65569e28cbf)
 
-When citing the processed data, cite **District-Level Tobacco Production in Bangladesh, 2015–16 to 2024–25**, the workbook filename, and the release tag or commit used. Cite the relevant BBS publication when referring to its official estimates.
+When citing the processed data, cite **District-Level Trends in Tobacco Cultivation, Production, and Yield in Bangladesh (2015–16 to 2024–25)**, the workbook filename, and the release tag or commit used. Cite the relevant BBS publication when referring to its official estimates.
