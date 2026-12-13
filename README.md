@@ -107,6 +107,8 @@ The **Bangladesh Bureau of Statistics (BBS)** is the source of the agricultural 
 
 When citing the processed data, cite **District-Level Trends in Tobacco Cultivation, Production, and Yield in Bangladesh (2015–16 to 2024–25)**, the workbook filename, and the release tag or commit used. Cite the relevant BBS publication when referring to its official estimates.
 
+**Archived release (v1.0.0):** [https://doi.org/10.5281/zenodo.25162609](https://doi.org/10.5281/zenodo.25162609)
+
 ## License
 
 The original analysis, charts, and documentation in this repository are
